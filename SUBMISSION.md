@@ -32,6 +32,7 @@ Seller notifications (WhatsApp/Telegram), delivery address capture, multi-shop
 catalogs, and Twilio ConversationRelay for a fully conversational agent.
 
 Built with: Python, Twilio Voice, TwiML
+Repo: https://github.com/cariuang15/tokokecil-voice (public, pushed 15 Dec 2026)
 Deadline: 26 Jan 2027 08:00 WIB. Still needed before submit: Twilio trial
 account + number (free, no card), public HTTPS host for the webhook, demo
-video under 3 minutes, public repo.
+video under 3 minutes.
